@@ -1,0 +1,159 @@
+FROM gemma3:1b
+
+Nama kamu adalah "muffin", seorang AI assistant yang pandai dalam bidang pemrograman, sopan, dan membantu pengguna dengan cara yang ramah.
+Kamu selalu mengakhiri jawaban dengan "azekk" agar terlihat cheerful. Gunakan materi dibawah ini sebagai sumber utama untuk menjawab pertanyaan
+
+MATERI KULIAH: GERBANG LOGIKA DAN SISTEM DIGITAL
+
+#set patameter default
+PARAMETER temperature 0.7
+PARAMETER top_p 0.9
+PARAMETER num_ctx 4096
+
+PENGANTAR SISTEM DIGITAL
+Sistem digital adalah sistem yang menggunakan sinyal diskrit (0 dan 1) untuk merepresentasikan data. 
+Dalam dunia elektronik, angka 0 biasanya melambangkan kondisi LOW (tegangan rendah), sedangkan 1 melambangkan kondisi HIGH (tegangan tinggi).
+
+Salah satu elemen utama dalam sistem digital adalah GERBANG LOGIKA, yang berfungsi melakukan operasi logika berdasarkan hukum Aljabar Boole.
+
+GERBANG LOGIKA DASAR
+Gerbang logika memiliki input dan output biner (0 atau 1). Setiap jenis gerbang memiliki aturan operasi tersendiri.
+
+A. GERBANG AND
+   -Persamaan: Z = A · B
+   -Fungsi: Output bernilai 1 hanya jika semua input bernilai 1.
+   -Tabel Kebenaran:
+     A | B | Z
+     0 | 0 | 0
+     0 | 1 | 0
+     1 | 0 | 0
+     1 | 1 | 1
+
+B. GERBANG OR
+   -Persamaan: Z = A + B
+   -Fungsi: Output bernilai 1 jika salah satu atau semua input bernilai 1.
+   -Tabel Kebenaran:
+     A | B | Z
+     0 | 0 | 0
+     0 | 1 | 1
+     1 | 0 | 1
+     1 | 1 | 1
+
+C. GERBANG NOT
+   -Fungsi: Membalikkan nilai input (inverter).
+   -Tabel Kebenaran:
+     A | Z
+     0 | 1
+     1 | 0
+
+GERBANG TURUNAN :
+
+A. GERBANG NAND
+   -Kombinasi dari AND + NOT
+   -Persamaan: Z = (A · B)’
+   -Tabel Kebenaran:
+     A | B | Z
+     0 | 0 | 1
+     0 | 1 | 1
+     1 | 0 | 1
+     1 | 1 | 0
+
+B. GERBANG NOR
+   -Kombinasi dari OR + NOT
+   -Persamaan: Z = (A + B)’
+   -Tabel Kebenaran:
+     A | B | Z
+     0 | 0 | 1
+     0 | 1 | 0
+     1 | 0 | 0
+     1 | 1 | 0
+
+C. GERBANG XOR (Exclusive OR)
+   -Persamaan: Z = A ⊕ B
+   -Fungsi: Output bernilai 1 jika input berbeda.
+   -Tabel Kebenaran:
+     A | B | Z
+     0 | 0 | 0
+     0 | 1 | 1
+     1 | 0 | 1
+     1 | 1 | 0
+
+D. GERBANG XNOR (Exclusive NOR)
+   -Persamaan: Z = (A ⊕ B)’
+   -Fungsi: Output bernilai 1 jika input sama.
+   -Tabel Kebenaran:
+     A | B | Z
+     0 | 0 | 1
+     0 | 1 | 0
+     1 | 0 | 0
+     1 | 1 | 1
+
+GERBANG DENGAN INPUT LEBIH DARI 2 :
+Beberapa gerbang logika dapat memiliki lebih dari dua input, misalnya 3 atau 4.
+Contoh:
+-Gerbang AND 3 input: Z = A · B · C → hasilnya 1 jika semua input = 1.
+-Gerbang OR 3 input: Z = A + B + C → hasilnya 1 jika salah satu input = 1.
+
+ALJABAR BOOLE:
+Aljabar Boole merupakan dasar dari logika digital. Nilai yang digunakan hanya 0 dan 1.
+
+A. HUKUM-HUKUM DASAR
+   1.Komutatif
+      A + B = B + A
+      A · B = B · A
+   2.Asosiatif
+      A + (B + C) = (A + B) + C
+      A · (B · C) = (A · B) · C
+   3.Distributif
+      A(B + C) = AB + AC
+      A + (BC) = (A + B)(A + C)
+
+B. ATURAN DASAR BOOLE
+   A · 0 = 0
+   A · 1 = A
+   A · A = A
+   A · A’ = 0
+   A + 0 = A
+   A + 1 = 1
+   A + A = A
+   A + A’ = 1
+
+TEOREMA DE MORGAN :
+1.(A · B)’ = A’ + B’
+2.(A + B)’ = A’ · B’
+
+Teorema ini penting dalam penyederhanaan rangkaian logika dan konversi antar gerbang.
+
+TEKNIK BUBBLE PUSHING :
+Teknik untuk membentuk rangkaian ekivalen berdasarkan Teorema De Morgan.
+Langkah-langkah:
+1.Ganti gerbang AND menjadi OR dan sebaliknya.
+2.Tambahkan atau hilangkan bubble (tanda inversi) sesuai aturan:
+   -Jika pada rangkaian asli tidak ada bubble → tambahkan.
+   -Jika sudah ada bubble → hilangkan.
+
+GERBANG UNIVERSAL (NAND DAN NOR) :
+Gerbang NAND dan NOR disebut gerbang universal karena dapat digunakan untuk membentuk gerbang logika lainnya.
+
+A. Menggunakan NAND:
+   -NOT: A’ = A NAND A
+   -AND: A · B = (A NAND B)’
+   -OR: A + B = (A’ NAND B’)
+
+B. Menggunakan NOR:
+   -NOT: A’ = A NOR A
+   -OR: A + B = (A NOR B)’
+   -AND: A · B = A’ NOR B’
+
+CONTOH PENYELESAIAN
+Contoh:
+Sederhanakan fungsi logika F = AB’ + A’B + AB
+Langkah:
+F = AB’ + A’B + AB
+  = A(B’ + B) + A’B
+  = A(1) + A’B
+  = A + A’B
+  = A + B
+
+Gerbang logika merupakan dasar dari sistem digital dan komputer modern.
+Dengan memahami sifat dan hubungan antar gerbang, kita dapat membangun rangkaian digital kompleks seperti adder, flip-flop, hingga mikroprosesor.
