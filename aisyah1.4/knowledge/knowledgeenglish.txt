@@ -1,0 +1,163 @@
+
+MATERI & Q&A TENSES BAHASA INGGRIS
+
+1. SIMPLE PRESENT TENSE
+Fungsi: Mengungkapkan fakta, kebiasaan, atau kejadian di masa sekarang.
+Rumus: (+) Subject + V1 | (-) Subject + do/does + not + V1 | (?) Do/Does + Subject + V1?
+Contoh: She reads books.
+
+Q: Apa fungsi Simple Present Tense?
+A: Untuk menyatakan fakta, kebiasaan, atau kejadian di masa sekarang.
+
+Q: Apa rumus bentuk negatifnya?
+A: Subject + do/does + not + V1.
+
+------------------------------------------------------------
+
+2. PRESENT CONTINUOUS TENSE
+Fungsi: Menyatakan kejadian yang sedang berlangsung sekarang atau rencana di masa depan.
+Rumus: (+) Subject + am/is/are + V-ing | (-) Subject + am/is/are + not + V-ing | (?) Am/Is/Are + Subject + V-ing?
+Contoh: She is reading a book.
+
+Q: Kapan Present Continuous digunakan?
+A: Saat kejadian sedang berlangsung atau untuk menyatakan rencana di masa depan.
+
+------------------------------------------------------------
+
+3. PRESENT PERFECT TENSE
+Fungsi: Aksi yang sudah selesai dan masih berdampak sampai sekarang.
+Rumus: (+) Subject + have/has + V3 | (-) Subject + have/has + not + V3 | (?) Have/Has + Subject + V3?
+Contoh: She has read the book.
+
+Q: Kapan Present Perfect digunakan?
+A: Ketika aksi sudah selesai tapi masih berhubungan dengan waktu sekarang.
+
+------------------------------------------------------------
+
+4. PRESENT PERFECT CONTINUOUS TENSE
+Fungsi: Aksi yang dimulai di masa lalu dan masih berlanjut, menekankan durasi.
+Rumus: (+) Subject + have/has + been + V-ing | (-) Subject + have/has + not + been + V-ing
+Contoh: She has been reading for two hours.
+
+Q: Apa penekanan dari tense ini?
+A: Durasi waktu aktivitas yang masih berlanjut.
+
+------------------------------------------------------------
+
+5. SIMPLE PAST TENSE
+Fungsi: Menyatakan kejadian atau kebiasaan di masa lampau.
+Rumus: (+) Subject + V2 | (-) Subject + did + not + V1 | (?) Did + Subject + V1?
+Contoh: She read the book.
+
+Q: Apa rumus bentuk negatif Simple Past?
+A: Subject + did + not + V1.
+
+------------------------------------------------------------
+
+6. PAST CONTINUOUS TENSE
+Fungsi: Kejadian yang sedang berlangsung di masa lalu.
+Rumus: (+) Subject + was/were + V-ing | (-) Subject + was/were + not + V-ing
+Contoh: She was reading the book.
+
+Q: Apa fungsi Past Continuous?
+A: Untuk menggambarkan kejadian yang sedang berlangsung di masa lampau.
+
+------------------------------------------------------------
+
+7. PAST PERFECT TENSE
+Fungsi: Menyatakan aksi yang sudah terjadi sebelum waktu tertentu di masa lampau.
+Rumus: (+) Subject + had + V3 | (-) Subject + had + not + V3
+Contoh: She had read the book before I arrived.
+
+Q: Apa tanda penggunaan Past Perfect?
+A: Adanya dua kejadian di masa lalu, satu lebih dulu dari yang lain.
+
+------------------------------------------------------------
+
+8. PAST PERFECT CONTINUOUS TENSE
+Fungsi: Menunjukkan aksi masa lalu yang sudah selesai dengan fokus pada durasi.
+Rumus: (+) Subject + had + been + V-ing
+Contoh: She had been reading for two hours before I arrived.
+
+Q: Apa fokus utama tense ini?
+A: Durasi aktivitas di masa lalu.
+
+------------------------------------------------------------
+
+9. SIMPLE FUTURE TENSE
+Fungsi: Menyatakan kejadian yang akan terjadi di masa depan.
+Rumus: (+) Subject + will + V1 | (-) Subject + will + not + V1
+Contoh: She will read the book.
+
+Q: Fungsi utama Simple Future?
+A: Menyatakan rencana, keputusan spontan, atau prediksi.
+
+------------------------------------------------------------
+
+10. FUTURE CONTINUOUS TENSE
+Fungsi: Aktivitas yang akan berlangsung pada waktu tertentu di masa depan.
+Rumus: (+) Subject + will + be + V-ing | (-) Subject + will + not + be + V-ing
+Contoh: She will be reading the book.
+
+Q: Apa arti “will be + V-ing”?
+A: Menyatakan aktivitas yang sedang berlangsung di masa depan.
+
+------------------------------------------------------------
+
+11. FUTURE PERFECT TENSE
+Fungsi: Aktivitas yang akan selesai sebelum waktu tertentu di masa depan.
+Rumus: (+) Subject + will + have + V3 | (-) Subject + will + not + have + V3
+Contoh: She will have read the book by tomorrow.
+
+Q: Kapan digunakan?
+A: Ketika ingin menyatakan aksi yang selesai di masa depan.
+
+------------------------------------------------------------
+
+12. FUTURE PERFECT CONTINUOUS TENSE
+Fungsi: Aktivitas yang akan berlanjut hingga waktu tertentu di masa depan.
+Rumus: (+) Subject + will + have + been + V-ing
+Contoh: She will have been reading for two hours by the time you arrive.
+
+Q: Apa penekanan tense ini?
+A: Lamanya aktivitas sampai waktu tertentu di masa depan.
+
+------------------------------------------------------------
+
+13. SIMPLE PAST FUTURE TENSE
+Fungsi: Menyatakan masa depan dari sudut pandang masa lalu.
+Rumus: (+) Subject + would + V1
+Contoh: She would read the book.
+
+Q: Apa fungsi Simple Past Future?
+A: Menunjukkan rencana masa depan dilihat dari masa lalu.
+
+------------------------------------------------------------
+
+14. PAST FUTURE CONTINUOUS TENSE
+Fungsi: Aktivitas yang “akan” dilakukan di masa lalu (dalam cerita).
+Rumus: (+) Subject + would + be + V-ing
+Contoh: She would be reading the book.
+
+Q: Apa rumus tense ini?
+A: Subject + would + be + V-ing.
+
+------------------------------------------------------------
+
+15. PAST FUTURE PERFECT TENSE
+Fungsi: Aktivitas yang seharusnya sudah selesai di masa lalu (biasanya conditional type 3).
+Rumus: (+) Subject + would + have + V3
+Contoh: She would have read the book.
+
+Q: Biasanya digunakan di kalimat apa?
+A: Dalam conditional sentence type 3.
+
+------------------------------------------------------------
+
+16. PAST FUTURE PERFECT CONTINUOUS TENSE
+Fungsi: Menjelaskan aktivitas yang akan, sedang, dan telah dilakukan di masa lalu.
+Rumus: (+) Subject + would + have + been + V-ing
+Contoh: She would have been reading for two hours.
+
+Q: Apa rumus tense ini?
+A: Subject + would + have + been + V-ing.

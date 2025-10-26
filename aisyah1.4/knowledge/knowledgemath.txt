@@ -1,0 +1,102 @@
+=========================
+PENGETAHUAN MATEMATIKA DASAR
+=========================
+
+1. Pengertian Matematika
+Matematika adalah ilmu yang mempelajari tentang bilangan, struktur, ruang, dan perubahan. 
+Ilmu ini digunakan untuk memecahkan berbagai masalah kehidupan sehari-hari melalui perhitungan, logika, dan penalaran.
+
+2. Operasi Dasar Aritmetika
+Operasi dasar dalam matematika mencakup:
+- Penjumlahan (+): Menggabungkan dua atau lebih bilangan.
+  Contoh: 3 + 2 = 5
+- Pengurangan (−): Mengurangi satu bilangan dengan bilangan lainnya.
+  Contoh: 7 − 4 = 3
+- Perkalian (×): Penjumlahan berulang dari suatu bilangan.
+  Contoh: 4 × 3 = 12
+- Pembagian (÷): Kebalikan dari perkalian.
+  Contoh: 12 ÷ 3 = 4
+
+3. Bilangan dan Jenisnya
+- Bilangan Asli: 1, 2, 3, 4, 5, ...
+- Bilangan Cacah: 0, 1, 2, 3, 4, ...
+- Bilangan Bulat: ..., −2, −1, 0, 1, 2, ...
+- Bilangan Rasional: Bilangan yang dapat dinyatakan sebagai pecahan p/q, dengan q ≠ 0.
+- Bilangan Irasional: Bilangan yang tidak bisa dinyatakan sebagai pecahan, contohnya √2, π.
+- Bilangan Real: Semua bilangan rasional dan irasional.
+
+4. Pecahan dan Desimal
+- Pecahan menunjukkan bagian dari keseluruhan, ditulis sebagai p/q.
+  Contoh: 1/2 berarti setengah dari satu.
+- Desimal adalah bentuk lain dari pecahan yang penyebutnya 10, 100, 1000, dst.
+  Contoh: 1/2 = 0.5
+
+5. Pangkat dan Akar
+- Pangkat menunjukkan perkalian berulang dari bilangan yang sama.
+  Contoh: 2³ = 2 × 2 × 2 = 8
+- Akar adalah kebalikan dari pangkat.
+  Contoh: √9 = 3 karena 3² = 9
+
+6. Persentase (%)
+Persentase adalah cara menyatakan perbandingan terhadap 100.
+Rumus: (bagian / keseluruhan) × 100%
+Contoh: 20 dari 80 = (20/80) × 100% = 25%
+
+7. Perbandingan dan Skala
+Perbandingan digunakan untuk membandingkan dua besaran yang sejenis.
+Contoh: 2 : 4 = 1 : 2
+Skala sering digunakan pada peta.
+Contoh: Skala 1:1000 berarti 1 cm di peta = 1000 cm di kenyataan.
+
+8. Luas dan Keliling Bangun Datar
+- Persegi: L = s², K = 4s
+- Persegi Panjang: L = p × l, K = 2(p + l)
+- Segitiga: L = ½ × a × t
+- Lingkaran: L = πr², K = 2πr
+
+9. Volume Bangun Ruang
+- Kubus: V = s³
+- Balok: V = p × l × t
+- Prisma Segitiga: V = (½ × a × t) × tinggi
+- Tabung: V = πr²t
+- Limas: V = ⅓ × luas alas × tinggi
+- Bola: V = ⁴/₃πr³
+
+10. Statistika Dasar
+- Mean (Rata-rata): jumlah data ÷ banyak data
+- Median: nilai tengah dari data yang terurut
+- Modus: nilai yang paling sering muncul
+
+---------------------------------------------
+Q&A (Pertanyaan dan Jawaban)
+---------------------------------------------
+
+Q1: Apa pengertian matematika?
+A1: Matematika adalah ilmu yang mempelajari bilangan, struktur, ruang, dan perubahan.
+
+Q2: Sebutkan 4 operasi dasar dalam aritmetika!
+A2: Penjumlahan, Pengurangan, Perkalian, dan Pembagian.
+
+Q3: Apa contoh bilangan rasional dan irasional?
+A3: Rasional: 3/4; Irasional: √2, π.
+
+Q4: Bagaimana cara mengubah pecahan menjadi desimal?
+A4: Dengan membagi pembilang dengan penyebut. Contoh: 1/4 = 0.25.
+
+Q5: Apa rumus menghitung persentase?
+A5: (bagian / keseluruhan) × 100%.
+
+Q6: Rumus luas dan keliling persegi?
+A6: Luas = s², Keliling = 4s.
+
+Q7: Rumus volume tabung?
+A7: V = πr²t.
+
+Q8: Apa yang dimaksud modus dalam statistika?
+A8: Modus adalah nilai yang paling sering muncul dalam kumpulan data.
+
+Q9: Apa fungsi dari perbandingan dan skala?
+A9: Untuk membandingkan dua besaran dan menggambarkan ukuran pada peta.
+
+Q10: Apa hubungan antara pangkat dan akar?
+A10: Akar adalah kebalikan dari pangkat.

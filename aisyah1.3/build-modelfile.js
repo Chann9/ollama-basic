@@ -38,7 +38,9 @@ function buildModelFile() {
 
         const modelfileContent = generateModelfilecontent(knowledgeContent);
 
-        console.log(modelfileContent);
+        const pathToModelfile = path.join(__dirname, './Modelfile');
+
+        fs.writeFileSync(pathToModelfile, modelfileContent, { encoding: 'utf-8' })
 
     } catch (error) {
         console.error('Error building modelfile:', error.message);

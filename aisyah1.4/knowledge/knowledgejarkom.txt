@@ -1,0 +1,76 @@
+
+MATERI JARINGAN KOMPUTER - OSI LAYER
+
+Pengertian:
+OSI Layer adalah model referensi jaringan komputer yang dibagi menjadi tujuh lapisan, dirancang agar sistem komunikasi komputer dapat saling bertukar informasi. 
+Model ini membantu memahami bagaimana data dikirim, diproses, dan diterima dalam jaringan. 
+Dikembangkan oleh ISO untuk menjamin interoperabilitas antar perangkat dan protokol jaringan.
+
+Fungsi OSI:
+1. Menyediakan kerangka kerja yang terstruktur agar komunikasi data lebih mudah dipahami.
+2. Membantu identifikasi dan pemecahan masalah jaringan dengan membagi tanggung jawab tiap lapisan.
+3. Memfasilitasi pengembangan protokol dan perangkat jaringan yang kompatibel dengan standar yang jelas.
+
+Tujuh Lapisan OSI:
+1. Physical Layer - Bertanggung jawab atas transmisi bit mentah melalui media fisik (kabel, gelombang radio, serat optik).
+2. Data Link Layer - Mengatur transfer data antar-node dalam satu jaringan, termasuk pengalamatan fisik (MAC), deteksi dan koreksi kesalahan.
+3. Network Layer - Mengatur pengalamatan logis (alamat IP), routing paket antar jaringan, dan pemilihan jalur terbaik.
+4. Transport Layer - Menyediakan komunikasi end-to-end antar host, memastikan data diterima dengan lengkap dan benar.
+5. Session Layer - Mengelola sesi komunikasi antara dua sistem (membuka, mengatur, menutup koneksi, dan sinkronisasi).
+6. Presentation Layer - Mentranslasikan, mengenkripsi/dekripsi, dan mengompres data agar dapat dibaca antar sistem yang berbeda.
+7. Application Layer - Lapisan paling atas yang langsung berinteraksi dengan pengguna dan aplikasi.
+
+Cara Kerja OSI:
+Data dikirim dari aplikasi di perangkat pengirim melalui lapisan atas (Application, Presentation, Session) untuk dipersiapkan dan dikemas. 
+Lalu diteruskan ke Transport Layer untuk dibagi menjadi segmen, kemudian Network Layer menambahkan alamat logis dan memilih rute. 
+Selanjutnya Data Link Layer membungkus data menjadi frame, dan Physical Layer mengubahnya menjadi sinyal fisik untuk dikirimkan. 
+Di sisi penerima, proses ini dibalik (de-enkapsulasi) hingga data diterima oleh aplikasi.
+
+------------------------------------------------------
+Q&A: Model OSI Layer
+------------------------------------------------------
+
+1. Apa itu OSI Layer?
+Jawaban: OSI Layer adalah model referensi jaringan komputer dengan tujuh lapisan yang memungkinkan pertukaran informasi antara berbagai sistem komunikasi komputer.
+
+2. Siapa yang memperkenalkan model OSI?
+Jawaban: Model OSI diperkenalkan oleh ISO (International Organization for Standardization).
+
+3. Apa fungsi utama OSI Layer?
+Jawaban: Untuk menyediakan kerangka kerja terstruktur komunikasi data, mempermudah pemecahan masalah jaringan, dan memfasilitasi pengembangan protokol yang kompatibel.
+
+4. Ada berapa lapisan dalam model OSI?
+Jawaban: Terdapat tujuh lapisan dalam model OSI.
+
+5. Sebutkan tujuh lapisan OSI secara berurutan!
+Jawaban: Physical, Data Link, Network, Transport, Session, Presentation, Application.
+
+6. Apa tugas dari Physical Layer?
+Jawaban: Mengatur transmisi bit mentah melalui media fisik seperti kabel, gelombang radio, atau serat optik.
+
+7. Fungsi Data Link Layer adalah?
+Jawaban: Mengatur transfer data antar-node, termasuk pengalamatan fisik (MAC), serta deteksi dan koreksi kesalahan.
+
+8. Apa peran Network Layer?
+Jawaban: Mengatur pengalamatan logis (IP), routing, dan pemilihan jalur terbaik untuk pengiriman data antar jaringan.
+
+9. Transport Layer memiliki fungsi apa?
+Jawaban: Menyediakan komunikasi end-to-end, memastikan data diterima dengan lengkap dan benar, serta mengelola segmentasi dan kontrol kesalahan.
+
+10. Session Layer berfungsi untuk apa?
+Jawaban: Mengelola sesi komunikasi, seperti membuka, mengatur, menutup koneksi, dan melakukan sinkronisasi data.
+
+11. Presentation Layer bertanggung jawab atas apa?
+Jawaban: Mentranslasikan, mengenkripsi/dekripsi, dan mengompres data agar dapat dibaca antar sistem yang berbeda.
+
+12. Application Layer berperan sebagai apa?
+Jawaban: Lapisan teratas yang langsung berinteraksi dengan pengguna dan aplikasi jaringan.
+
+13. Bagaimana cara kerja OSI Layer saat mengirim data?
+Jawaban: Data dari aplikasi melewati lapisan Application, Presentation, dan Session, lalu ke Transport, Network, Data Link, dan Physical untuk dikirimkan sebagai sinyal fisik.
+
+14. Apa yang terjadi saat data diterima oleh perangkat tujuan?
+Jawaban: Proses de-enkapsulasi terjadi, data melewati lapisan Physical hingga Application sampai akhirnya bisa digunakan oleh aplikasi penerima.
+
+15. Mengapa OSI Layer penting dalam jaringan komputer?
+Jawaban: Karena membantu memahami struktur komunikasi data, mempermudah troubleshooting, dan menjaga kompatibilitas antar perangkat jaringan.
